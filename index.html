@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Explorer</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🌤️ Weather Explorer</h1>
+      <nav>
+        <button id="btn-temperature">Temperature</button>
+        <button id="btn-conditions">Conditions</button>
+      </nav>
+    </header>
+
+    <main id="app">
+      <div class="search-container">
+        <h2>Search for a city</h2>
+        <input type="text" id="city-input" placeholder="e.g. New York" />
+        <button id="search-btn">Search</button>
+        <p id="error-msg" class="error"></p>
+      </div>
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

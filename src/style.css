@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #e8f4fd;
+  color: #1a1a2e;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #1a73e8;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+}
+
+nav button {
+  background-color: #ffffff;
+  color: #1a73e8;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+nav button:hover {
+  background-color: #d2e3fc;
+}
+
+main {
+  padding: 40px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-bottom: 24px;
+  font-size: 1.5rem;
+  color: #1a1a2e;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+#city-input {
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 2px solid #1a73e8;
+  border-radius: 8px;
+  outline: none;
+  background-color: #ffffff;
+  width: 100%;
+}
+
+#city-input:focus {
+  border-color: #0d47a1;
+}
+
+#search-btn,
+.search-again {
+  background-color: #1a73e8;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#search-btn:hover,
+.search-again:hover {
+  background-color: #0d47a1;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 0.9rem;
+}
+
+.weather-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.weather-row {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+}
+
+.weather-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.weather-stat span {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #1a73e8;
+}
+
+.weather-stat label {
+  font-size: 0.85rem;
+  color: #666666;
+}
+
+.weather-stat.big span {
+  font-size: 2.5rem;
+}
